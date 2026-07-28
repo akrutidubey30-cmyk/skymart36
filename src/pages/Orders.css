@@ -1,0 +1,86 @@
+.orders-page{
+    padding:60px 8%;
+    background:#f8fafc;
+    min-height:100vh;
+}
+
+.orders-page h1{
+    text-align:center;
+    margin-bottom:40px;
+    color:#0f172a;
+}
+
+.order-card{
+    background:white;
+    border-radius:18px;
+    padding:30px;
+    margin-bottom:35px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.order-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.status{
+    background:#22c55e;
+    color:white;
+    padding:8px 18px;
+    border-radius:30px;
+    font-size:14px;
+}
+
+.customer-info{
+    margin-bottom:30px;
+}
+
+.customer-info h4{
+    margin-bottom:15px;
+}
+
+.customer-info p{
+    margin:8px 0;
+}
+
+.ordered-products{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.ordered-item{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    border-top:1px solid #e5e7eb;
+    padding-top:20px;
+}
+
+.ordered-item img{
+    width:110px;
+    height:110px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.ordered-item h4{
+    margin-bottom:10px;
+}
+
+@media(max-width:768px){
+
+.order-header{
+    flex-direction:column;
+    gap:15px;
+    align-items:flex-start;
+}
+
+.ordered-item{
+    flex-direction:column;
+    text-align:center;
+}
+
+}

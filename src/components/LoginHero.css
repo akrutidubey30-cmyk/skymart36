@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+.login-hero{
+    width:60%;
+    min-height:100vh;
+    background:linear-gradient(135deg,#0b1220,#111827,#1f2937);
+    color:#fff;
+    padding:60px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    position:relative;
+    overflow:hidden;
+}
+
+/* Glow */
+
+.bg-circle{
+    position:absolute;
+    border-radius:50%;
+    filter:blur(80px);
+}
+
+.circle1{
+    width:350px;
+    height:350px;
+    background:#84cc16;
+    opacity:.18;
+    top:-120px;
+    right:-120px;
+}
+
+.circle2{
+    width:280px;
+    height:280px;
+    background:#2563eb;
+    opacity:.18;
+    left:-80px;
+    bottom:-80px;
+}
+
+/* Logo */
+
+.hero-header{
+    z-index:5;
+}
+
+.logo{
+    font-size:38px;
+    font-weight:700;
+    color:#c7ff3f;
+}
+
+.logo span{
+    color:white;
+}
+
+/* Main */
+
+.hero-content{
+    z-index:5;
+}
+
+.greeting{
+    color:#c7ff3f;
+    letter-spacing:3px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.hero-content h1{
+    font-size:78px;
+    line-height:82px;
+    margin-top:15px;
+    margin-bottom:15px;
+    font-weight:800;
+}
+
+.hero-title{
+    font-size:80px;
+    line-height:82px;
+    margin:18px 0;
+    font-weight:800;
+}
+
+.welcome{
+    color:#d9ff4a;
+    display:block;
+    text-shadow:0 0 20px rgba(255, 237, 74, 0.35);
+}
+
+
+.hero-content p{
+    width:500px;
+    color:#cbd5e1;
+    font-size:18px;
+    line-height:32px;
+}
+
+/* Cards */
+
+.stats{
+    display:flex;
+    gap:20px;
+    z-index:5;
+}
+
+.card{
+    width:170px;
+    padding:28px;
+    border-radius:22px;
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h2{
+    color:#c7ff3f;
+    margin-bottom:10px;
+    font-size:34px;
+}
+
+.card p{
+    color:#d1d5db;
+    font-size:15px;
+}
+
+/* Mobile */
+
+@media(max-width:1000px){
+
+.login-hero{
+    display:none;
+}
+
+}

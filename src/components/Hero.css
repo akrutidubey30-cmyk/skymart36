@@ -1,0 +1,115 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.hero{
+    width:100%;
+    min-height:90vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 8%;
+    background:linear-gradient(135deg,#eff6ff,#f8fafc);
+    gap:60px;
+}
+
+.hero-left{
+    flex:1;
+}
+
+.offer{
+    display:inline-block;
+    background:#2563eb;
+    color:#fff;
+    padding:10px 20px;
+    border-radius:30px;
+    font-size:14px;
+    margin-bottom:25px;
+}
+
+.hero-left h1{
+    font-size:64px;
+    line-height:1.1;
+    color:#0f172a;
+    margin-bottom:25px;
+}
+
+.hero-left p{
+    font-size:18px;
+    color:#64748b;
+    line-height:1.8;
+    max-width:550px;
+    margin-bottom:35px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:20px;
+}
+
+.shop-btn,
+.deal-btn{
+    padding:16px 34px;
+    font-size:16px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.shop-btn{
+    background:#2563eb;
+    color:#fff;
+}
+
+.shop-btn:hover{
+    background:#1d4ed8;
+}
+
+.deal-btn{
+    background:#fff;
+    color:#2563eb;
+    border:2px solid #2563eb;
+}
+
+.deal-btn:hover{
+    background:#2563eb;
+    color:#fff;
+}
+
+.hero-right{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.hero-right img{
+    width:100%;
+    max-width:650px;
+    border-radius:25px;
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+}
+
+@media(max-width:900px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.hero-left h1{
+    font-size:42px;
+}
+
+.hero-buttons{
+    justify-content:center;
+}
+
+.hero-right img{
+    margin-top:30px;
+}
+
+}

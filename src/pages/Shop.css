@@ -1,0 +1,48 @@
+.shop-page{
+    padding:40px 8%;
+    background:#f8fafc;
+    min-height:100vh;
+}
+
+.shop-page h1{
+    text-align:center;
+    font-size:42px;
+    color:#0f172a;
+    margin-bottom:35px;
+}
+
+.shop-controls{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-bottom:40px;
+}
+
+.shop-controls input,
+.shop-controls select{
+    padding:14px 18px;
+    border-radius:10px;
+    border:1px solid #d1d5db;
+    font-size:16px;
+    min-width:220px;
+}
+
+.shop-controls input:focus,
+.shop-controls select:focus{
+    outline:none;
+    border-color:#2563eb;
+}
+
+@media(max-width:768px){
+
+.shop-controls{
+    flex-direction:column;
+}
+
+.shop-controls input,
+.shop-controls select{
+    width:100%;
+}
+
+}

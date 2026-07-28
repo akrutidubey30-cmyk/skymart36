@@ -1,0 +1,16 @@
+.products-grid {
+  width: 100%;
+  padding: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 30px;
+  background: #f8fafc;
+}
+
+@media(max-width:768px){
+
+.products-grid{
+    padding:20px;
+}
+
+}

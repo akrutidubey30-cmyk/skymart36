@@ -1,0 +1,22 @@
+.success-container{
+    width:100%;
+    height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    gap:20px;
+}
+
+.success-container h1{
+    color:green;
+}
+
+.success-container button{
+    padding:15px 30px;
+    border:none;
+    background:#d9ff00;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+}

@@ -1,0 +1,72 @@
+.dashboard{
+    padding:50px 60px;
+}
+
+.welcome-card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#161b22;
+    border-radius:25px;
+    padding:50px;
+    margin-bottom:40px;
+}
+
+.welcome-card h1{
+    font-size:50px;
+    color:white;
+}
+
+.welcome-card p{
+    color:#9ca3af;
+    width:500px;
+    line-height:28px;
+    margin:20px 0;
+}
+
+.welcome-card button{
+    background:#c7ff3f;
+    border:none;
+    padding:15px 30px;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+}
+
+.welcome-card img{
+    width:420px;
+    border-radius:20px;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.stat-card{
+    background:#161b22;
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+    transition:.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-8px);
+}
+
+.stat-card svg{
+    color:#c7ff3f;
+    margin-bottom:15px;
+}
+
+.stat-card h2{
+    color:white;
+    margin-bottom:10px;
+}
+
+.stat-card p{
+    color:#9ca3af;
+}
